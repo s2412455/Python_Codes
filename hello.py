@@ -3,4 +3,5 @@ def circle_area(radius):
     return (22/7) * (radius**2)
 
 # Calling the function
+user_input = float(input('Please enter the radius of circle in cm:'))
 print(f'Area of Circle: {circle_area(15):.2f}')
